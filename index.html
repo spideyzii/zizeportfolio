@@ -285,7 +285,7 @@ dialog::backdrop{background:#000d}
   <div class="socials rv" id="socials"></div>
 </section>
 
-<footer>© zize's portfolio · isi karya masih contoh</footer>
+<footer>© zize's portfolio · 2027</footer>
 
 <dialog id="dlg" aria-label="Pratinjau"><button class="close" type="button" id="x">Tutup</button><div id="dbody"></div></dialog>
 
@@ -474,7 +474,7 @@ function media(k, sub){
   box.type = "button";
   box.setAttribute("aria-label", "Lihat lebih besar: " + k.judul);
   if (!k.file) {
-    box.textContent = "＋ taruh karyamu di sini";
+    box.textContent = "＋";
     box.onclick = () => openWorkPreview(k, sub);
     return box;
   }
